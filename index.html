@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALUMNOS</title>
+    <style></style>
+    <script type="text/javascript" src="./scrpt.js"></script>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body onload="consultarAPI()">
+    <header>
+        <h3>GESTIÓN DE ALUMNOS UTCH</h3>
+    </header>
+
+
+    <div class="form-container">
+        <h4 id="form-title">Agregar Alumno</h4>
+        <input type="hidden" id="alumno-id">
+        <input type="text" id="nombre" placeholder="Nombre completo">
+        <input type="text" id="carrera" placeholder="Carrera">
+        <input type="number" id="cuatri" placeholder="Cuatrimestre">
+        <input type="text" id="matricula" placeholder="Matrícula">
+        <button class="btn-add" onclick="guardarAlumno()">Guardar Alumno</button>
+        <button class="btn-add" onclick="guardarAPI()">Guardar en API</button>
+    </div>
+    <div class="panel">
+        <div>
+            <h4>ID</h4>
+        </div>
+        <div>
+            <h4>NOMBRE</h4>
+        </div>
+        <div>
+            <h4>CARRERA</h4>
+        </div>
+        <div>
+            <h4>CUATRIMESTRE</h4>
+        </div>
+        <div>
+            <h4>MATRICULA</h4>
+        </div>
+        <div style="grid-column: span 2;">
+            <h4>ACCIONES</h4>
+        </div>
+    </div>
+    <div id="alumnos" class="alumnos-grid"></div>
+</body>
+
+</html>
